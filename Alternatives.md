@@ -1,1 +1,1 @@
-[Alternative approach using shell script](https://embracethered.com/blog/posts/2022/post-exploit-pam-ssh-password-grabbing/)
+[Alternative approach of credentials sniffing using pam_exec.so and the shell script.](https://embracethered.com/blog/posts/2022/post-exploit-pam-ssh-password-grabbing/)
